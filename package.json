@@ -37,7 +37,7 @@
     "daisyui": "5.7.50",
     "oxfmt": "^0.75.0",
     "oxlint": "^1.90.0",
-    "oxlint-tsgolint": "^7.0.2005",
+    "oxlint-tsgolint": "^7.0.2009",
     "supabase": "^2.122.0",
     "tailwindcss": "^4.3.3",
     "typescript": "~7.0.2",
